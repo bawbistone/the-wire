@@ -2,7 +2,7 @@ const SEASON_INTROS=[
 {s:1,t:"第一季 · 毒贩调查",p:"巴尔的摩重案组警探麦克纳蒂与联邦同事经秘密渠道追查 Barksdale 毒帮的金钱流向。表面是街头毒贩，实则组织有分工、有现金流。警方靠窃听与卧底拼图，毒帮靠忠诚与暴力维持地盘。两边都在系统缝隙里挣扎，程序与人性经常冲突。"},
 {s:2,t:"第二季 · 港口与工会",p:"镜头切向港口：码头工会领袖 Frank Sobotka 为保住工人饭碗，和走私网络搭上边。货船死亡事件让联邦与警方撞到一起。底层毒贩、工会、中层权力的贪腐被放在同一张网里看。"},
 {s:3,t:"第三季 · 毒品合法化试点",p:"西区指挥官 Colvin 提出有管制的毒品试点，把街面交易搬进可控区域。改革派、守旧派、政客、毒帮四方拉扯。警方想救人，市府想要面子，毒帮趁机重组。理想主义在现实里被反复碾压。"},
-{s:4,t:"第四季 · 学校与儿童",p:"四个孩子 Naymond、Dukie、Michael、Randy 在学校和街区之间长大。警方、教师、毒贩、父母的命运交织。Prezبو 在教室里学着当老师，Cutty 试图当教练。孩子们被迫在毒贩世界里找位置，循环感最强烈的一季。"},
+{s:4,t:"第四季 · 学校与儿童",p:"四个孩子 Naymond、Dukie、Michael、Randy 在学校和街区之间长大。警方、教师、毒贩、父母的命运交织。Prezbo 在教室里学着当老师，Cutty 试图当教练。孩子们被迫在毒贩世界里找位置，循环感最强烈的一季。"},
 {s:5,t:"第五季 · 媒体与城市",p:"McNulty 的连环杀手谎言引发全市媒体大战。报社为了业绩、警方为了破案、政客为了选举互相利用。记者 Templeton 的报道与真相边界模糊。最后讨论的是：在讲流量的时代，故事本身算不算一种毒品。"}
 ];
 const CHARACTERS=[
@@ -107,7 +107,7 @@ function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
 function render(){
  const q=(document.getElementById('q').value||'').toLowerCase();
  const active=document.querySelector('#seasonNav button.active').dataset.season;
- const list=ALL_EPISODES.filter(e=>(active==='all'||String(e.season)===active)&&(e.title.toLowerCase().includes(q)||e.summary.includes(q)||String(e.num)===q));
+ const list=ALL_EPISODES.filter(e=>(active==='all'||String(e.season)===active)&&(e.title.toLowerCase().includes(q)||e.summary.toLowerCase().includes(q)||String(e.num)===q));
  document.getElementById('count').textContent=`共 ${list.length} 集`;
  const box=document.getElementById('episodes');box.innerHTML='';
  [1,2,3,4,5].forEach(s=>{
