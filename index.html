@@ -3,19 +3,38 @@
 <body>
 <header class="hero">
 <h1>《火线》The Wire · 中文分集概要</h1>
-<p>五季共 60 集，每集约 500 字原创梗概 + 主要人物归属与故事弧。本站为原创改述，不含原剧台词、剧本或受版权保护文本，仅用于剧情介绍与学习。故事背景：巴尔的摩毒贩、警方、码头、政治与媒体如何互相牵动。</p>
+<p>五季共 60 集原创中文梗概 + 全面人物归属与故事弧。本站为原创改述，不含原剧台词、剧本或受版权保护文本，仅用于剧情介绍与学习。故事背景：巴尔的摩毒贩、警方、码头、政治与媒体如何互相牵动。</p>
 <div><span class="badge">S1 13集</span><span class="badge">S2 12集</span><span class="badge">S3 12集</span><span class="badge">S4 13集</span><span class="badge">S5 10集</span></div>
 </header>
-<nav id="seasonNav">
+<nav id="viewNav">
+<button data-view="intro" class="active">整体介绍</button>
+<button data-view="eps">分集概要</button>
+<button data-view="chars">人物归属与故事</button>
+<button data-view="seasons">全季一句话</button>
+</nav>
+<nav id="seasonNav" style="display:none">
 <button data-season="all" class="active">全部</button>
 <button data-season="1">第一季·毒贩调查</button><button data-season="2">第二季·港口与工会</button><button data-season="3">第三季·试点</button><button data-season="4">第四季·学校与儿童</button><button data-season="5">第五季·媒体与城市</button>
 </nav>
 <div class="controls"><input id="q" placeholder="搜索集名、人物或关键词…"><div id="count"></div></div>
 <main>
-<section id="overview"><h2>全季一句话</h2><div id="seasonIntros"></div></section>
-<section id="characters"><h2>人物归属与故事</h2><div id="charGrid" class="grid"></div></section>
-<section><h2>分集概要</h2><div id="episodes"></div></section>
+<section id="introSec"><h2>《火线》整体介绍</h2>
+<div class="card"><h3>这是什么剧</h3><div class="summary">《火线》（The Wire）是 HBO 于 2002 至 2008 年播出的五季电视剧，由前报记者 David Simon 创作。故事设在巴尔的摩西区与港口，讲毒品、警方、码头、学校、政治与媒体如何在一个城市里互相牵动。剧集刻意压慢节奏，不靠爽文式反转，而靠窃听账本、走访小人物、看制度怎样运转来拼图。观众会先以为在看警匪剧，后来发现每个系统都很像毒贩：都有分工、有 KPI、有甩锅、有钱流。剧名‘火线’既是枪线，也是把日常当成接线员拉起的一条细线。</div></div>
+<div class="card"><h3>创作者与现实感</h3><div class="summary">David Simon 曾是《巴尔的摩太阳报》记者，亲眼看过街头、警局、法庭与市政派系如何办事。他把长年跑新闻的观察搬进电视剧：不让任何人干净到底，也不让任何人一脸反派地输光。巴尔的摩的码头、清真寺旁的街角、吹风的警局走廊、报社的深夜灯光都带着纪实感。台词里有街头规矩、警局黑话、政客术语，人物靠小事立住，而不是靠金句立威。很多情节来自真实个案的改编，但本介绍与全站概要均为中文原创改述，不复制原剧文本。</div></div>
+<div class="card"><h3>主题：制度与人</h3><div class="summary">五季的暗线只有一句：人都在系统里，而系统不关心人。毒品经济是钱流，大案是政绩，学校是升学率，码头是饭碗，报纸是销量。McNulty 想靠案子证明自己，Rawls 和 Burrell 靠数字保官，Stringer 把毒帮做成公司，Frank 把工会做成生意，Templeton 把假案做成头条——不同世界同一种算盘。剧集每集都给一个小选择：卖不卖消息、顶不顶罪、写不写真相、让不让孩子读书。没有人能靠一集洗白，也没有人会被一集判错。</div></div>
+<div class="card"><h3>五季怎么看</h3><div class="summary">第一季·毒贩调查：从窃听账本看 Barksdale 毒帮的组织图。第二季·港口与工会：把街头货追到集装箱，看 Frank Sobotka 的工会饭碗。第三季·试点：Colvin 的 Hamsterdam 试点，毒品、暴力与病症能否一起管。第四季·学校与儿童：Namond、Dukie、Michael、Randy 在学校与街区之间长大。第五季·媒体与城市：McNulty 的连环杀手谎言与 Templeton 的头条，讲故事的人成了另一种毒贩。本站每一季、每一集、每一个人物都按可选择展示的方式打开，方便按季、按人物来回翻。</div></div>
+<div class="card"><h3>人物是怎么看的</h3><div class="summary">人物不分主角配角，只分位置：谁有枪、谁有钱、谁有话筒、谁在收钱、谁被收钱。McNulty 和 Bunk 一对、Stringer 与 Avon 一对、Marlo 和 Snoop、Chris 一对、Frank 与 Ziggy 父子、Colvin 与 Rawls、Gus 与 Templeton、Prezbo 与 Cutty——每对都在互相托举，也互相拖累。Omar 是例外：不卖毒却总抢毒贩，被所有人记在心里。Bubbles 是线头：毒瘾、线人、清醒瞬间缠成一根线。本站人物卡片写明归属、story 与结局，点开可用类别筛选（警察/法律、街区/毒帮、港口/走私、政治/媒体），支持搜索。</div></div>
+<div class="card"><h3>口碑与看点</h3><div class="summary">《火线》被广泛认为是有史以来最伟大的电视剧之一，强在耐看：第一遍看故事，第二遍看系统，第三遍会发现每句抱怨都是伏笔。它不急着把真相都说完，让观众自己拼一拼窃听、账本、报纸、教室和集装箱。看点不在谁先开枪，而在谁先签字、谁先泄密、谁先认怂。本站每集概要不受字数限制，力求写清 A/B/C 线、人物抉择和集尾转折。看完这里，再去看原剧，会知道笑点、杀点、疼点为什么在那个镜头等着。</div></div>
+</section>
+<div id="introWrap" style="display:none"></div>
+<section id="episodesSec" style="display:none"><h2>分集概要</h2><div id="episodes"></div></section>
+<section id="overview" style="display:none"><h2>全季一句话</h2>
+<nav id="seasonPickNav"><button data-sf="all" class="active">全部</button><button data-sf="1">第一季·毒贩调查</button><button data-sf="2">第二季·港口与工会</button><button data-sf="3">第三季·试点</button><button data-sf="4">第四季·学校与儿童</button><button data-sf="5">第五季·媒体与城市</button></nav>
+<div id="seasonIntros"></div></section>
+<section id="characters" style="display:none"><h2>人物归属与故事</h2>
+<nav id="charFilterNav"><button data-cf="all" class="active">全部</button><button data-cf="警察/法律">警察/法律</button><button data-cf="街区/毒帮">街区/毒帮</button><button data-cf="港口/走私">港口/走私</button><button data-cf="政治/媒体">政治/媒体</button></nav>
+<div id="charGrid" class="grid"></div></section>
 </main>
 <footer>剧情概要为原创梗概，人物与情节说明基于公开播出信息整理。数据来源说明：集名与播出顺序参考公开剧集资料，情节为本站原创改述。本站与 HBO 无关联，版权归原作品方所有。仓库：https://github.com/bawbistone/the-wire · Pages：https://bawbistone.github.io/the-wire/</footer>
-<script src="app.js?v=20261204"></script>
+<script src="app.js?v=20261204b"></script>
 </body></html>
