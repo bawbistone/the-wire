@@ -177,6 +177,8 @@ function handleHash(){
   }
 }
 var _origRenderL=render;
-render=function(){ _origRenderL(); injectLinks(); handleHash(); };
+var _rendering=false;
+render=function(){ if(_rendering){_origRenderL();return;} _rendering=true; try{_origRenderL(); injectLinks(); handleHash();}finally{_rendering=false;} };
 window.addEventListener('hashchange',handleHash);
+injectLinks();
 handleHash();
