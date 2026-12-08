@@ -178,7 +178,9 @@ function handleHash(){
 }
 var _origRenderL=render;
 var _rendering=false;
-render=function(){ if(_rendering){_origRenderL();return;} _rendering=true; try{_origRenderL(); injectLinks(); handleHash();}finally{_rendering=false;} };
+render=function(){ if(_rendering){_origRenderL(); injectLinks(); return;} _rendering=true; try{_origRenderL(); injectLinks();}finally{_rendering=false;} };
 window.addEventListener('hashchange',handleHash);
+var _qEl=document.getElementById('q');
+if(_qEl){ _qEl.addEventListener('input',function(){ setTimeout(injectLinks,0); }); }
 injectLinks();
 handleHash();
